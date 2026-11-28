@@ -1,0 +1,11 @@
+# Local research-run ledger and transient files
+.runs/
+outputs/.drafts/*.pdf
+outputs/.drafts/*-pdf-*.txt
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
