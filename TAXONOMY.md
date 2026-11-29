@@ -20,6 +20,21 @@ only one box hides that distinction.
 A paper can appear in more than one row when it genuinely spans tasks. Its
 canonical record lists all applicable tags.
 
+### Output-contract tags
+
+Use one or more of these in addition to the task row:
+
+- `raster` — pixel/mask floorplan image
+- `vector` — editable polygons, lines, or room/door graph
+- `mesh` — triangle mesh or point cloud
+- `b-rep` — boundary-representation CAD solid
+- `implicit` — neural field, occupancy field, or radiance field
+- `simulator` — scene JSON, Unity/AI2-THOR environment, or similar runtime data
+- `code` — executable Blender/Infinigen/other procedural program
+
+These tags prevent “3D generation” from collapsing editable geometry, renderable
+fields, simulator scenes, and code into one category.
+
 ## Axis 2 — Method family
 
 ### Procedural generation

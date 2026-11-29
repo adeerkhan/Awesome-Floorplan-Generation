@@ -27,3 +27,15 @@ below refer to that snapshot.
 - Search endpoints and inaccessible sources are recorded.
 - Citation counts are omitted from the main tables; when reported, the index and
   check date are named.
+- The reference repository's image/video generation sections are not copied
+  wholesale. Here, image conditioning appears under raster generation or
+  reconstruction; video-only work is adjacent unless a floorplan is central.
+
+## Secondary survey resource
+
+The 2025 review *Computer-Aided Layout Generation for Building Design* links
+[`jcliu0428/awesome-building-layout-generation`](https://github.com/jcliu0428/awesome-building-layout-generation).
+It was cloned at commit
+[`2c5d35ac8059012bf4adc4ae2f4be3e95b04a3cb`](https://github.com/jcliu0428/awesome-building-layout-generation/tree/2c5d35ac8059012bf4adc4ae2f4be3e95b04a3cb).
+The checked repository contains only a README with the project title, so it is
+recorded as a verified link but not used as a populated taxonomy reference.
