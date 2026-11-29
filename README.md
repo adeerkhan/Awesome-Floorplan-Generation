@@ -37,6 +37,7 @@
   - [Reconstruction and Conversion](#reconstruction-and-conversion)
     - [Raster-to-Vector and Floorplan Understanding](#raster-to-vector-and-floorplan-understanding)
     - [Scan-to-Plan and Scan-to-BIM](#scan-to-plan-and-scan-to-bim)
+    - [Partial-plan Completion](#partial-plan-completion)
     - [2D-to-3D Reconstruction](#2d-to-3d-reconstruction)
 - [Datasets](#datasets)
   - [2D Floorplan Datasets](#2d-floorplan-datasets)
@@ -180,29 +181,48 @@ in the checked boundary.
 
 | Year | Venue | Method | Paper | Project | Repo@GitHub |
 |------|-------|---------|-------|---------|-------------|
+| 2017 | ICCV | Raster-to-Vector: typed junction prediction plus integer-programming primitive selection; source checked | [Raster-to-Vector: Revisiting Floorplan Transformation](https://doi.org/10.1109/ICCV.2017.241) | [Project](https://art-programmer.github.io/floorplan-transformation.html) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=art-programmer/FloorplanTransformation)](https://github.com/art-programmer/FloorplanTransformation) |
 | 2019 | SCIA | CubiCasa5K: multi-task floorplan parser and SVG dataset; source checked | [CubiCasa5K: A Dataset and an Improved Multi-Task Model for Floorplan Image Analysis](https://arxiv.org/abs/1904.01920v1) | [Dataset](https://zenodo.org/record/2613548) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=CubiCasa/CubiCasa5k)](https://github.com/CubiCasa/CubiCasa5k) |
+| 2019 | ICCV | Deep Floor Plan Recognition: shared encoder and boundary-guided room attention; source checked | [Deep Floor Plan Recognition Using a Multi-Task Network with Room-Boundary-Guided Attention](https://doi.org/10.1109/ICCV.2019.00919) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=zlzeng/DeepFloorplan)](https://github.com/zlzeng/DeepFloorplan) |
 | 2021 | ICCV | FloorPlanCAD: vector CAD symbol dataset and panoptic baseline; site checked | [FloorPlanCAD: A Dataset for Floor Plan Image Analysis](https://arxiv.org/abs/2105.07147v2) | [Dataset](https://floorplancad.github.io/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=floorplancad/floorplancad.github.io)](https://github.com/floorplancad/floorplancad.github.io) |
-| 2021 | CVPR | Residential floor plan recognition and reconstruction | [Residential Floor Plan Recognition and Reconstruction](https://doi.org/10.1109/CVPR46437.2021.01644) |  |  |
-| 2023 | CVPR | Two-level queries for floorplan reconstruction | [Connecting the Dots: Floorplan Reconstruction Using Two-Level Queries](https://doi.org/10.1109/CVPR52729.2023.00088) |  |  |
+| 2021 | CVPR | Residential floor plan recognition, metric vectorization, and 3D reconstruction; no official repo found | [Residential Floor Plan Recognition and Reconstruction](https://doi.org/10.1109/CVPR46437.2021.01644) |  |  |
+| 2022 | CVPR | HEAT: corner detection plus holistic edge-attention Transformer; source checked | [HEAT: Holistic Edge Attention Transformer for Structured Reconstruction](https://doi.org/10.1109/CVPR52688.2022.00384) | [Project](https://heat-structured-reconstruction.github.io/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=woodfrog/heat)](https://github.com/woodfrog/heat) |
+| 2023 | CVPR | RoomFormer: two-level room/corner queries and polygon matching; source checked | [Connecting the Dots: Floorplan Reconstruction Using Two-Level Queries](https://doi.org/10.1109/CVPR52729.2023.00088) | [Project](https://ywyue.github.io/RoomFormer/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=ywyue/RoomFormer)](https://github.com/ywyue/RoomFormer) |
+| 2023 | arXiv | GLSP: junction heatmap plus attention GNN for typed line segments; no official repo found | [Parsing Line Segments in Floor Plan Images with Graph Neural Networks](https://arxiv.org/abs/2303.03851v1) | [Author](https://chenmingxiang110.github.io/publication/paper_2303_03851) |  |
+| 2024 | Computer Graphics Forum | Raster-to-Graph: autoregressive structural graph prediction; source checked | [Raster-to-Graph: Floorplan Recognition via Autoregressive Graph Prediction with an Attention Transformer](https://doi.org/10.1111/cgf.15007) | [Author](https://wutomwu.github.io/particulars.html?id=5) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=SizheHu/Raster-to-Graph)](https://github.com/SizheHu/Raster-to-Graph) |
+| 2024 | ASTI / DTIIC-PACT | SketchPLAN: sketch segmentation, vectorization, and Revit conversion; abstract only | [SketchPLAN: Recognition and Vectorization of Floorplan Sketches](https://doi.org/10.1007/978-3-031-59329-1_6) | [Publisher](https://link.springer.com/chapter/10.1007/978-3-031-59329-1_6) |  |
 
 #### Scan-to-Plan and Scan-to-BIM
 
 | Year | Venue | Method | Paper | Project | Repo@GitHub |
 |------|-------|---------|-------|---------|-------------|
+| 2018 | ECCV | FloorNet: PointNet, top-down FCN, RGB CNN, and integer programming; source checked | [FloorNet: A Unified Framework for Floorplan Reconstruction from 3D Scans](https://doi.org/10.1007/978-3-030-01231-1_13) | [Project](https://art-programmer.github.io/floornet.html) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=art-programmer/FloorNet)](https://github.com/art-programmer/FloorNet) |
+| 2019 | ICCV | Floor-SP: room proposals plus coordinate descent and shortest-path optimization; source checked | [Floor-SP: Inverse CAD for Floorplans by Sequential Room-Wise Shortest Path](https://doi.org/10.1109/ICCV.2019.00275) | [Project](https://jcchen.me/floor-sp/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=woodfrog/floor-sp)](https://github.com/woodfrog/floor-sp) |
 | 2020 | arXiv | Scan2Plan: deep voting plus shortest-path room perimeters | [Scan2Plan: Efficient Floorplan Generation from 3D Scans of Indoor Scenes](https://arxiv.org/abs/2003.07356v1) |  |  |
-| 2020 | Applied Sciences | Automatic 2D floorplan CAD generation from 3D point clouds | [Automatic 2D Floorplan CAD Generation from 3D Point Clouds](https://doi.org/10.3390/app10082817) |  |  |
+| 2020 | Applied Sciences | Point-cloud CAD: plane segmentation, IFC walls, and SVG export; source checked | [Automatic 2D Floorplan CAD Generation from 3D Point Clouds](https://doi.org/10.3390/app10082817) | [Repo](https://github.com/joyjo/to-generate-2D-floorplan-CAD-from-3D-point-clouds) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=joyjo/to-generate-2D-floorplan-CAD-from-3D-point-clouds)](https://github.com/joyjo/to-generate-2D-floorplan-CAD-from-3D-point-clouds) |
 | 2021 | ISPRS Journal of Photogrammetry and Remote Sensing | Space partitioning and energy minimization from raw sensor data | [Floorplan Generation from 3D Point Clouds: A Space Partitioning Approach](https://doi.org/10.1016/j.isprsjprs.2021.02.012) | [HAL](https://hal.inria.fr/hal-03387916) |  |
 | 2022 | Automation in Construction | 3D deep learning plus morphological BIM generation | [BIM Generation from 3D Point Clouds by Combining 3D Deep Learning and Improved Morphological Approach](https://doi.org/10.1016/j.autcon.2022.104422) |  |  |
+| 2023 | NeurIPS | SLIBO-Net: dual Transformer plus cell-complex regularization; linked project is dead | [SLIBO-Net: Floorplan Reconstruction from 3D Point Clouds](https://doi.org/10.52202/075280-2118) | [NTHU](https://cgv.cs.nthu.edu.tw/projects/none5) |  |
 | 2023 | arXiv | PointNet++ semantics plus RANSAC for clutter-resistant scan-to-plan | [A Hybrid Semantic-Geometric Approach for Clutter-Resistant Floorplan Generation from Building Point Clouds](https://arxiv.org/abs/2305.15420v1) |  |  |
+| 2024 | ECCV | PolyRoom: segmentation-initialized room queries and contour sampling; source checked | [PolyRoom: Polygon-Based Room Shape Generation](https://arxiv.org/abs/2407.10439v1) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=3dv-casia/PolyRoom)](https://github.com/3dv-casia/PolyRoom) |
+| 2024 | ECCV | FRI-Net: room-wise implicit occupancy and shape assembly; source checked | [FRI-Net: Floorplan Reconstruction via Room-Wise Implicit Representation](https://arxiv.org/abs/2407.10687v1) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Daisy-1227/FRI-Net)](https://github.com/Daisy-1227/FRI-Net) |
 | 2024 | arXiv | Structure-preserving planar simplification of indoor point clouds | [Structure-Preserving Planar Simplification for Indoor Environments](https://arxiv.org/abs/2408.06814v2) |  |  |
 | 2024 | Journal of Building Engineering | Iterative RANSAC line segmentation for indoor floorplan reconstruction | [Floor Plan Reconstruction from Indoor 3D Point Clouds Using Iterative RANSAC Line Segmentation](https://doi.org/10.1016/j.jobe.2024.109238) |  |  |
+
+#### Partial-plan Completion
+
+| Year | Venue | Method | Paper | Project | Repo@GitHub |
+|------|-------|---------|-------|---------|-------------|
+| 2023 | BMVC | Cascading room/door decoders plus House-GAN++ refinement; code coming soon | [Floorplan Restoration by Structure Hallucinating Transformer Cascades](https://arxiv.org/abs/2206.00645v4) | [Project](https://sepidsh.github.io/floorplan_restore) |  |
+| 2023 | ICCV Workshops | Graph-conditioned diffusion from sparse room polygons; no official repo found | [Floor Plan Reconstruction from Sparse Views Combining Graph Neural Network and Diffusion](https://doi.org/10.1109/ICCVW60793.2023.00173) | [Record](https://researchportal.ip-paris.fr/en/publications/floor-plan-reconstruction-from-sparse-views-combining-graph-neura/) |  |
+| 2025 | CAADRIA | FloorplanMAE: masked autoencoder completion from partial plans; no official repo found | [FloorplanMAE: A Self-Supervised Framework for Complete Floorplan Generation from Partial Inputs](https://arxiv.org/abs/2506.08363v2) |  |  |
 
 #### 2D-to-3D Reconstruction
 
 | Year | Venue | Method | Paper | Project | Repo@GitHub |
 |------|-------|---------|-------|---------|-------------|
 | 1998 | ACM VRST | Semi-automated extrusion and modeling from architectural plans; full text blocked | [Reconstruction of 3D Virtual Buildings from 2D Architectural Floor Plans](https://doi.org/10.1145/293701.293704) | [CUHK](https://research.cuhk.edu.hk/en/publications/reconstruction-of-3d-virtual-buildings-from-2d-architectural-floo-2) |  |
-| 2018 | ECCV | FloorNet: unified framework for floorplan reconstruction from 3D scans | [FloorNet: A Unified Framework for Floorplan Reconstruction from 3D Scans](https://doi.org/10.1007/978-3-030-01231-1_13) |  |  |
+| 2018 | ECCV | FloorNet: unified framework for floorplan reconstruction from 3D scans; source checked | [FloorNet: A Unified Framework for Floorplan Reconstruction from 3D Scans](https://doi.org/10.1007/978-3-030-01231-1_13) | [Project](https://art-programmer.github.io/floornet.html) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=art-programmer/FloorNet)](https://github.com/art-programmer/FloorNet) |
 | 2023 | MVA | Automatic reconstruction of semantic 3D models from 2D floor plans | [Automatic Reconstruction of Semantic 3D Models from 2D Floor Plans](https://doi.org/10.23919/MVA57639.2023.10215746) |  |  |
 
 ## Datasets
@@ -333,6 +353,28 @@ unless explicitly stated.
 - **FPDS:** no official repository was found.
 - **Blueprint-Bench:** generation scripts exist; scoring and leaderboard code are
   not in the checked repository.
+- **Raster-to-Vector:** the Torch7 implementation and integer-programming stage
+  exist, but the README says the PyTorch port was not evaluated and raw training
+  images are withheld.
+- **DeepFloorplan:** source exists, but it targets Python 2.7/TensorFlow 1.10 and
+  produces raster segmentation rather than editable vectors.
+- **FloorNet and Floor-SP:** source exists, but both depend on legacy environments,
+  external data/checkpoints, and integer-programming or shortest-path solvers.
+- **HEAT:** source exists; evaluation discards crossing edges and unclosed loops,
+  and the repository carries a GPL/non-commercial note.
+- **RoomFormer, PolyRoom, and FRI-Net:** source exists, but reproduction needs
+  external processed data/checkpoints, compiled operations, or MMDetection
+  changes.
+- **Raster-to-Graph:** source exists, but only axis-aligned walls are recognized;
+  LIFULL images and annotations require separate approval/request.
+- **Point-cloud CAD:** source implements IFC/SVG export, but hard-codes wall height
+  at 2.0 m and thickness at 0.5 m; doors, windows, and stairs remain future work.
+- **SLIBO-Net:** the paper says code is available, but the linked project returned
+  404 at check time.
+- **Floorplan Restoration, FloorplanMAE, and Sparse Views:** no official source
+  repository was located.
+- **GRAPS and RRU:** exact-name searches did not resolve either acronym to a
+  verifiable primary floorplan paper; no citation was invented.
 - **Featured review paper:** DOI, authors, venue, year, and references are
   verified. Publisher full text was blocked; no paper-specific repository was
   identified. Related author repositories are not treated as code for the review.
