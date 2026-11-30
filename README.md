@@ -135,7 +135,7 @@ under Commercial and Large-scale Layouts; these repeats are not additional studi
 | 2026 | AAAI | HouseTune: LLM chain-of-thought initialization plus diffusion refinement | [HouseTune: Two-Stage Floorplan Generation with LLM Assistance](https://doi.org/10.1609/aaai.v40i16.38417) |  |  |
 | 2026 | arXiv | RenoLayout: renovation plus furniture layout with CPT-SFT-RL; no repository found | [RenoLayout: Unified Floorplan Renovation and Furniture Layout for Constraint-Aware Residential Design](https://arxiv.org/abs/2610.21366v1) |  |  |
 | 2026 | arXiv | FML: structured floorplan markup language and autoregressive transformer | [Unified Vector Floorplan Generation via Markup Representation](https://arxiv.org/abs/2604.04859v1) | [Project](https://mapooon.github.io/FMLPage) |  |
-| 2026 | arXiv | HomeWorld: whole-home LLM floorplans plus furnished 3D scenes; official repository is README/assets only, with code/training/inference/dataset forthcoming | [HomeWorld: A Unified Floorplan-to-Furnished Framework for Generating Controllable, Densely Interactive Whole-Home Scenes](https://arxiv.org/abs/2606.06390v1) | [Project](https://kairos-homeworld.github.io/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Kairos-HomeWorld/HomeWorld)](https://github.com/Kairos-HomeWorld/HomeWorld) |
+| 2026 | ECCV | HomeWorld: whole-home LLM floorplans plus furnished 3D scenes; source checked at `f27ac177`—floorplan/furniture/object scripts and public checkpoint/data, but no root license/lockfile; Blender/SAM3D/Qwen/API stages remain external | [HomeWorld: A Unified Floorplan-to-Furnished Framework for Generating Controllable, Densely Interactive Whole-Home Scenes](https://doi.org/10.1007/978-3-032-37335-9_3); [arXiv](https://arxiv.org/abs/2606.06390v1) | [Project](https://kairos-homeworld.github.io/); [Model](https://huggingface.co/Wenbo-huggingface/HomeWorld-FloorPlan-Gen); [Floorplan data](https://huggingface.co/datasets/Wenbo-huggingface/HomeWorld-Floorplan); [Scene data](https://huggingface.co/datasets/Kairos-HomeWorld/HomeWorld-Data) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Kairos-HomeWorld/HomeWorld)](https://github.com/Kairos-HomeWorld/HomeWorld) |
 | 2024 | CAADRIA | LLM-to-plan decoder with five interactive editing operations; advertised repository returned 404 | [ChatDesign: Bootstrapping Generative Floor Plan Design With Pre-trained Large Language Models](https://doi.org/10.52842/conf.caadria.2024.1.099) |  |  |
 | 2025 | EMNLP | CARD cross-modal role agents with iterative generation/editing and RAG code auditing; no official repository found | [CARD: Cross-modal Agent Framework for Generative and Editable Residential Design](https://doi.org/10.18653/v1/2025.emnlp-main.473) | [ACL](https://aclanthology.org/2025.emnlp-main.473/) |  |
 | 2025 | ACL | VQ-VAE tokenizer and autoregressive LLM with architect-preference RLHF; official repository returned 404, compliance/interpretability unresolved | [FloorPlan-LLaMa: Aligning Architects’ Feedback and Domain Knowledge in Architectural Floor Plan Generation](https://doi.org/10.18653/v1/2025.acl-long.331) | [ACL](https://aclanthology.org/2025.acl-long.331/) |  |
@@ -411,7 +411,7 @@ is raster/vector/graph floorplan data.
 | 2024 | arXiv | DStruct2Design: numerical self/prompt consistency and graph metrics; source checked | [DStruct2Design](https://arxiv.org/abs/2407.15723v1) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=plstory/DS2D)](https://github.com/plstory/DS2D) |
 | 2025 | ACM Multimedia | MRED-14: multimodal residential energy dataset and generator | [MRED-14](https://doi.org/10.1145/3746027.3754949) | [ACM](https://dl.acm.org/doi/10.1145/3746027.3754949) |  |
 | 2025 | Buildings | RFP-A: room count, graph, quadrant, and per-room IoU evaluation | [Comprehensive Dedicated Metrics for Floor Plan Generation](https://doi.org/10.3390/buildings15101674) | [Publisher](https://www.mdpi.com/2075-5309/15/10/1674) |  |
-| 2025 | arXiv | Blueprint-Bench: photo-to-plan benchmark for LLMs, image models, agents, and humans; generation-only repository, sample public, scorer/leaderboard and most benchmark data not public | [Blueprint-Bench](https://arxiv.org/abs/2509.25229v1) | [Leaderboard](https://andonlabs.com/evals/blueprint-bench) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=AndonLabs/Blueprint-Bench-generation)](https://github.com/AndonLabs/Blueprint-Bench-generation) |
+| 2025 | arXiv | Blueprint-Bench: photo-to-plan benchmark for LLMs, image models, agents, and humans; archived generation-only repository, sample public, scorer/leaderboard and most benchmark data not public | [Blueprint-Bench](https://arxiv.org/abs/2509.25229v1) | [Leaderboard](https://andonlabs.com/evals/blueprint-bench) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=AndonLabs/Blueprint-Bench-generation)](https://github.com/AndonLabs/Blueprint-Bench-generation) |
 | 2025 | ICCCBE | Replication of two point-cloud-to-floorplan methods on residential datasets | [Evaluating Automated Floorplan Generation: Benchmark on Residential Buildings](https://doi.org/10.1007/978-3-031-87364-5_34) | [DepositOnce](https://doi.org/10.14279/depositonce-23913) |  |
 | 2025 (online 2024) | International Journal of Architectural Computing | Hybrid quantitative/qualitative evaluation of generated floorplans on MSD; abstract only, full text blocked | [Floor plan generation: The interplay among data, machine, and designer](https://doi.org/10.1177/14780771241290649) |  |  |
 | 2026 | arXiv | RPLAN-SSI: space-syntax integration and distributional alignment | [Rethinking Floorplan Generation with Space Syntax: From Design Theory to Model Improvement](https://arxiv.org/abs/2602.22507v4) |  |  |
@@ -524,9 +524,22 @@ not additional studies.
 ## Repository Scrutiny
 
 A repository link is not a reproduction claim. The following checks were made
-against pinned commits on 2026-11-28/29. “Source checked” means README and named
-implementation files were read; no model was trained or paper metric reproduced
-unless explicitly stated.
+against pinned commits on 2026-11-28–30. Round 4 re-resolved **95/95** GitHub
+links: 94 repositories are active and one is archived; 79 have no GitHub release.
+GitHub reports recognized SPDX labels for 45 repositories, NOASSERTION/other
+labels for 19, and no recognized label for 31. “Source checked” means README and
+named implementation files were read; no model was trained or paper metric
+reproduced unless explicitly stated.
+
+- **Static checks:** R1 compiled 40 selected Python files across 16 repositories;
+  R2 passed 56 Python/JSON/TOML/shell checks across 13 repositories.
+- **Bounded execution:** LayoutGen passed 14 tests and an offline mock SVG/JSON
+  run; RLVR passed eight tests from `src/dataset_convert`, although root-level
+  pytest collection fails on `rplan_graph` import; R3 passed 36/49 probes, with
+  13 failed or blocked by legacy compatibility or missing dependencies;
+  floorcheck passed 131 tests. An earlier fpvec-lab run passed 21 core tests,
+  with its renderer blocked by missing OpenCV. These checks do not reproduce
+  paper metrics.
 
 - **House-GAN++:** the improved mask-conditioned generator exists, but the
   default train/test scripts import a different generator. Paper-faithful
@@ -563,9 +576,9 @@ unless explicitly stated.
   no implementation, data, weights, or license was verified.
 - **HouseMind:** project and paper links open, but code is labeled forthcoming.
 - **FPDS:** no official repository was found.
-- **Blueprint-Bench:** generation scripts and a sample are public; the scorer,
-  leaderboard code, and most of the 50-apartment benchmark data are not in the
-  checked repository.
+- **Blueprint-Bench (`6e9b9a62`, archived):** generation scripts and a sample
+  are public; the scorer, leaderboard code, and most of the 50-apartment
+  benchmark data are not in the checked repository.
 - **Raster-to-Vector:** the Torch7 implementation and integer-programming stage
   exist, but the README says the PyTorch port was not evaluated and raw training
   images are withheld.
@@ -606,11 +619,15 @@ unless explicitly stated.
   paths are implemented; it requires Windows, Vectorworks, and Solibri licenses
   and covers early-stage components only.
 - **RLVR (`cf985784`):** verifiable rewards and vLLM JSON generation are
-  implemented; RPLAN is request-only, no root license was visible, and
-  accessibility/egress/daylight/structure/local-code rewards are absent.
+  implemented; eight dataset-convert tests passed with Shapely available, but
+  root-level pytest collection fails because `rplan_graph` is not importable
+  without the dataset-convert working directory. RPLAN is request-only, no root
+  license was visible, and accessibility/egress/daylight/structure/local-code
+  rewards are absent.
 - **LayoutGen (`ff4d01c9`):** the evaluation gate and deterministic
-  dimensional/legal-rule checks are implemented; quantitative experiment scripts
-  and the Z3 baseline are absent, and mock mode exists.
+  dimensional/legal-rule checks are implemented; 14 tests and an offline mock
+  CLI run passed, producing SVG/JSON. Live provider APIs were not run, and the
+  quantitative experiment scripts and Z3 baseline are absent.
 - **HypergraphFormer (`91634282`):** Qwen/LoRA generation and deterministic
   edit primitives are implemented; the checked CLI is not an autonomous LLM
   tool-calling policy, external C#/Mono/vLLM dependencies remain, and the code
@@ -635,8 +652,10 @@ unless explicitly stated.
   code/weights require an application and carry an academic-only restriction.
 - **Layout2Scene (`bd7da6ed`):** geometry, appearance, TSDF extraction,
   Blender refinement, and benchmark scripts are present; reproduction needs
-  Blender, submodules, CUDA, and 8.64 GB of external weights. The README claims
-  MIT, but no root license file was found at the pin.
+  Blender, submodules, CUDA, and 8.64 GB of external weights. Python 3 compile
+  checks fail in `experiment/layout2scene/exp_scene.py:125` and
+  `script/data/ctrlroom/convert_layout_from_ctrlroom_format.py:143`. The README
+  claims MIT, but no root license file was found at the pin.
 - **TreeSearchGen (`ee963008`):** the layout/Blender/GLB pipeline exists, but
   the repository has drifted to the 2026 extension `2606.06002`, retains an
   author-machine path, needs external APIs/assets, and advertises `2503.16113`
@@ -675,8 +694,11 @@ unless explicitly stated.
 - **ChatAssistDesign (`2f0db9b6`):** official LLM designer/memory managers and
   ConDiffPlan training/editing source are present; non-commercial GPLv3,
   external data/weights, and stale README paths remain.
-- **HomeWorld (`cdca1cae`):** the author-owned repository is README/assets only;
-  code, training, inference, and dataset are forthcoming.
+- **HomeWorld (`f27ac177`):** the repository has drifted materially from the
+  README/assets-only `cdca1cae` pin. Floorplan, furniture, and object scripts are
+  now present, and the official README links public floorplan checkpoint/data;
+  no root license or root lockfile was found, and Blender, SAM 3D, Qwen-Image,
+  external assets, and provider APIs remain separate dependencies.
 - **Tell2Design (`938d9c02`):** T5 source and dataset tooling exist; no root
   license file was found, run/license paths are stale, `T5` scripts contain
   author-machine paths, and the dataset is CC BY-NC 4.0.
@@ -685,11 +707,16 @@ unless explicitly stated.
   terms remain unresolved.
 - **Vitruvio (`48043d6`):** perspective-sketch-to-mesh source is present, but
   the stack is legacy, data/weights are request-gated, and bundled mesh-fusion
-  code has separate non-commercial terms.
+  code has separate non-commercial terms. Current compatibility probes fail on
+  a Python-2-style `print` statement in a bundled test and the removed `np.int`
+  alias in `im2mesh/utils/binvox_rw.py`.
 - **I-Design (`7bc891c7`):** multi-agent furniture/scene source is present, not
   architectural floorplan generation, and no license file was found.
 - **Ctrl-Room (`60b2b935`):** source, weights, data, and inference are released;
   detailed training instructions remain pending and the repository is GPL-3.0.
+  A bundled Panoformer file fails Python 3 compilation because non-UTF-8
+  comments have no encoding declaration, and the panorama utility import is
+  blocked by missing OpenCV in the bounded environment.
 - **FloorPlanCAD (`2052d21c`):** the repository is the project website, not
   implementation; the project shut down in early 2022, annotations/site are
   CC BY-NC 4.0, and drawing copyright remains with the owners.
@@ -741,7 +768,9 @@ unless explicitly stated.
   refinement signals are implemented; no root license was found and SceneOnto
   generation needs external datasets.
 - **BuildingBlock (`1b5edf44`):** the official release covers Stage 1 only;
-  original Stage 2 is proprietary and code/data carry non-commercial terms.
+  original Stage 2 is proprietary and code/data carry non-commercial terms. The
+  generation CLI imports `turtle.color` in `BuildingBlock/scripts/utils.py:2`,
+  so the bounded `--help` probe failed without `python3-tkinter`.
 - **Layout-guided SceneCraft (`33cc5f8b`):** training/inference source is
   present; checkpoints/processed layouts are external, and this NeurIPS 2024
   work is distinct from the ICML 2024 Blender-code SceneCraft.
