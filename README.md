@@ -125,8 +125,8 @@ reproducibility triage—not engineering sign-off or a cross-paper SOTA ranking.
 | 2026 | CVPR | HouseMind | [Tokenization Allows Multimodal Large Language Models to Understand, Generate and Edit Architectural Floor Plans](https://arxiv.org/abs/2603.11640v1) | [Project](https://housemind.github.io/) |  |
 | 2026 | AAAI | HouseTune | [HouseTune: Two-Stage Floorplan Generation with LLM Assistance](https://doi.org/10.1609/aaai.v40i16.38417) |  |  |
 | 2026 | arXiv | RenoLayout | [RenoLayout: Unified Floorplan Renovation and Furniture Layout for Constraint-Aware Residential Design](https://arxiv.org/abs/2610.21366v1) |  |  |
-| 2026 | arXiv | FML | [Unified Vector Floorplan Generation via Markup Representation](https://arxiv.org/abs/2604.04859v1) | [Project](https://mapooon.github.io/FMLPage) |  |
-| 2026 | ECCV | **HomeWorld** | [HomeWorld: A Unified Floorplan-to-Furnished Framework for Generating Controllable, Densely Interactive Whole-Home Scenes](https://doi.org/10.1007/978-3-032-37335-9_3); [arXiv](https://arxiv.org/abs/2606.06390v1) | [Project](https://kairos-homeworld.github.io/); [Model](https://huggingface.co/Wenbo-huggingface/HomeWorld-FloorPlan-Gen); [Floorplan data](https://huggingface.co/datasets/Wenbo-huggingface/HomeWorld-Floorplan); [Scene data](https://huggingface.co/datasets/Kairos-HomeWorld/HomeWorld-Data) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Kairos-HomeWorld/HomeWorld)](https://github.com/Kairos-HomeWorld/HomeWorld) |
+| 2026 | CVPR | FML | [Unified Vector Floorplan Generation via Markup Representation](https://openaccess.thecvf.com/content/CVPR2026/html/Shiohara_Unified_Vector_Floorplan_Generation_via_Markup_Representation_CVPR_2026_paper.html); [arXiv](https://arxiv.org/abs/2604.04859v1) | [Project](https://mapooon.github.io/FMLPage) |  |
+| 2026 | ECCV | **HomeWorld** | [HomeWorld: A Unified Floorplan-to-Furnished Framework for Generating Controllable, Densely Interactive Whole-Home Scenes](https://doi.org/10.1007/978-3-032-37335-9_3); [arXiv](https://arxiv.org/abs/2606.06390v1) | [Project](https://kairos-homeworld.github.io/); [Model](https://huggingface.co/Wenbo-huggingface/HomeWorld-FloorPlan-Gen); [Floorplan data](https://huggingface.co/datasets/Wenbo-huggingface/HomeWorld-Floorplan); [Scene data](https://huggingface.co/datasets/Kairos-HomeWorld/HomeWorld-Data); [Furniture assets](https://huggingface.co/datasets/Wenbo-huggingface/HouseHold-Assets) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Kairos-HomeWorld/HomeWorld)](https://github.com/Kairos-HomeWorld/HomeWorld) |
 | 2024 | CAADRIA | ChatDesign | [ChatDesign: Bootstrapping Generative Floor Plan Design With Pre-trained Large Language Models](https://doi.org/10.52842/conf.caadria.2024.1.099) |  |  |
 | 2025 | EMNLP | CARD | [CARD: Cross-modal Agent Framework for Generative and Editable Residential Design](https://doi.org/10.18653/v1/2025.emnlp-main.473) | [ACL](https://aclanthology.org/2025.emnlp-main.473/) |  |
 | 2025 | ACL | FloorPlan-LLaMa | [FloorPlan-LLaMa: Aligning Architects’ Feedback and Domain Knowledge in Architectural Floor Plan Generation](https://doi.org/10.18653/v1/2025.acl-long.331) | [ACL](https://aclanthology.org/2025.acl-long.331/) |  |
@@ -191,7 +191,7 @@ output; DeepLayout and Graph2Plan are placed by their final vector output.
 | 2024 | ACM Multimedia | Cons2Plan | [Cons2Plan: Vector Floorplan Generation from Various Conditions](https://doi.org/10.1145/3664647.3680681) |  |  |
 | 2024 | SIGGRAPH Asia Posters | Transformer diffusion | [Boundary Conditioned Floor Layout Generation with Diffusion Model](https://doi.org/10.1145/3681756.3697884) |  |  |
 | 2024 | CVPR | **MaskPLAN** | [MaskPLAN: Masked Generative Layout Planning from Partial Input](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_MaskPLAN_Masked_Generative_Layout_Planning_from_Partial_Input_CVPR_2024_paper.html) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=HangZhangZ/MaskPLAN)](https://github.com/HangZhangZ/MaskPLAN) |
-| 2024 | arXiv | **SE-VGAE** | [SE-VGAE: Unsupervised Disentangled Representation Learning for Interpretable Architectural Layout Design Graph Generation](https://arxiv.org/abs/2406.17418v1) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=JanineCHEN/SE-VGAE)](https://github.com/JanineCHEN/SE-VGAE) |
+| 2025 (preprint 2024) | Building and Environment | **SE-VGAE** | [SE-VGAE: Unsupervised Disentangled Representation Learning for Interpretable Architectural Layout Design Graph Generation](https://doi.org/10.1016/j.buildenv.2025.113450); [arXiv](https://arxiv.org/abs/2406.17418v1) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=JanineCHEN/SE-VGAE)](https://github.com/JanineCHEN/SE-VGAE) |
 | 2025 | AAAI | GSDiff | [GSDiff: Synthesizing Vector Floorplans via Geometry-Enhanced Structural Graph Generation](https://doi.org/10.1609/aaai.v39i16.33904) |  |  |
 | 2025 | IEEE TVCG | DiffPlanner | [Eliminating Rasterization: Direct Vector Floor Plan Generation with DiffPlanner](https://doi.org/10.1109/TVCG.2025.3559682) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=shidong-wang/DiffPlanner)](https://github.com/shidong-wang/DiffPlanner) |
 | 2025 | ACM Multimedia | FloorplanSBS | [FloorplanSBS: Synthesizing Vector Floorplans by Patch-Based Floorplan Segmentation](https://doi.org/10.1145/3746027.3754556) | [Author PDF](https://wutomwu.github.io/publications/2025-FloorplanSBS/paper.pdf) |  |
@@ -219,7 +219,7 @@ output; DeepLayout and Graph2Plan are placed by their final vector output.
 | 2025 | SIGSPATIAL UrbanAI | GeoTexBuild | [GeoTexBuild: 3D Building Model Generation from Map Footprints](https://doi.org/10.1145/3764926.3771944) |  |  |
 | 2026 | arXiv | PlanCraft | [PlanCraft: Sketch, Refine, and Furnish for Architect-Inspired Progressive 3D Residential Scene Generation](https://arxiv.org/abs/2607.23491v3) |  |  |
 | 2026 | ECCV | **ShellMaker** | [ShellMaker: Language-Guided Exterior Completion under Structural Constraints](https://arxiv.org/abs/2606.31680v1) | [Project](https://ruiqixu37.github.io/ShellMaker_web/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=ruiqixu37/ShellMaker)](https://github.com/ruiqixu37/ShellMaker) |
-| 2026 | arXiv | Sketch retrieval | [Retrieval-Augmented Sketch-Guided 3D Building Generation](https://arxiv.org/abs/2603.16612v1) |  |  |
+| 2026 | CAADRIA | Sketch retrieval | [Retrieval-Augmented Sketch-Guided 3D Building Generation](https://doi.org/10.52842/conf.caadria.2026.1.427); [arXiv](https://arxiv.org/abs/2603.16612v1) |  |  |
 
 Scope note: GeoTexBuild is footprint/site-adjacent; Top2Pano produces
 panorama/occupancy, not editable mesh or IFC.
@@ -264,7 +264,7 @@ from the ICML 2024 Blender-code SceneCraft (`2403.01248`) in Language-to-3D.
 | 2024 | ECCV | **AnyHome** | [AnyHome: Open-Vocabulary Generation of Structured and Textured 3D Homes](https://arxiv.org/abs/2312.06644v3) | [Project](https://ivl.cs.brown.edu/research/anyhome) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=FreddieRao/anyhome_github)](https://github.com/FreddieRao/anyhome_github) |
 | 2024 | CVPR | **Holodeck** | [Holodeck: Language Guided Generation of 3D Embodied AI Environments](https://arxiv.org/abs/2312.09067v2) | [Project](https://yueyang1996.github.io/holodeck/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=allenai/Holodeck)](https://github.com/allenai/Holodeck) |
 | 2024 | ICML | SceneCraft | [SceneCraft: An LLM Agent for Synthesizing 3D Scenes as Blender Code](https://arxiv.org/abs/2403.01248v1) | [PMLR](https://proceedings.mlr.press/v235/hu24g.html) |  |
-| 2025 | 3DV | **3D-GPT** | [3D-GPT: Procedural 3D Modeling with Large Language Models](https://arxiv.org/abs/2310.12945v2) | [Project](https://chuny1.github.io/3DGPT/3dgpt.html) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Chuny1/3DGPT)](https://github.com/Chuny1/3DGPT) |
+| 2025 | 3DV | **3D-GPT** | [3D-GPT: Procedural 3D Modeling with Large Language Models](https://doi.org/10.1109/3DV66043.2025.00119); [arXiv](https://arxiv.org/abs/2310.12945v2) | [Project](https://chuny1.github.io/3DGPT/3dgpt.html) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Chuny1/3DGPT)](https://github.com/Chuny1/3DGPT) |
 | 2025 | SIGGRAPH | **BuildingBlock** | [BuildingBlock: A Hybrid Approach for Structured Building Generation](https://doi.org/10.1145/3721238.3730705) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Tencent/BuildingBlock)](https://github.com/Tencent/BuildingBlock) |
 | 2026 | CVPR | **MANSION** | [MANSION: Multi-floor lANguage-to-3D Scene generatIOn for loNg-horizon tasks](https://arxiv.org/abs/2603.11554v1) | [Project](https://agibotgeneral.github.io/mansion-site/); [Dataset](https://huggingface.co/datasets/superbigsaw/MansionWorld) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=AgibotGeneral/MANSION)](https://github.com/AgibotGeneral/MANSION) |
 | 2026 | CVPR | WorldGen | [WorldGen: From Text to Traversable and Interactive 3D Worlds](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_WorldGen_From_Text_to_Traversable_and_Interactive_3D_Worlds_CVPR_2026_paper.html) | [Project](https://www.meta.com/blog/worldgen-3d-world-generation-reality-labs-generative-ai-research/) |  |
@@ -316,7 +316,7 @@ MANSION and is not an additional study.
 | 2025 | NeurIPS | **CAGE** | [CAGE: Continuity-Aware edGE Network Unlocks Robust Floorplan Reconstruction](https://doi.org/10.52202/085713-4412) | [arXiv](https://arxiv.org/abs/2509.15459v2) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=ee-Liu/CAGE)](https://github.com/ee-Liu/CAGE) |
 | 2025 | IEEE TVCG | **PolyGraph** | [PolyGraph: A Graph-Based Method for Floorplan Reconstruction From 3D Scans](https://doi.org/10.1109/TVCG.2025.3544769) | [Author PDF](https://personal.ntu.edu.sg/yhe/papers/2025-tvcg-polygraph.pdf) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Fern327/PolyGraph)](https://github.com/Fern327/PolyGraph) |
 | 2025 | arXiv | FloorSAM | [FloorSAM: SAM-Guided Floorplan Reconstruction with Semantic-Geometric Fusion](https://arxiv.org/abs/2509.15750v1) | [Repo (placeholder)](https://github.com/Silentbarber/FloorSAM) |  |
-| 2026 | EC3 (accepted) | **BIMStruct3D** | [BIMStruct3D: A Fully Automated Hybrid Learning Scan-to-BIM Pipeline with Integrated Topology Refinement](https://arxiv.org/abs/2604.24311v2) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=humantecheu/pystruct3d)](https://github.com/humantecheu/pystruct3d) |
+| 2026 | EC3 | **BIMStruct3D** | [BIMStruct3D: A Fully Automated Hybrid Learning Scan-to-BIM Pipeline with Integrated Topology Refinement](https://doi.org/10.35490/ec3.2026.197); [arXiv](https://arxiv.org/abs/2604.24311v2) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=humantecheu/pystruct3d)](https://github.com/humantecheu/pystruct3d) |
 
 Scope note: FloorNet appears only in this section. Structure-Preserving Planar
 Simplification is contextual point-cloud preprocessing; no floorplan/BIM output
@@ -499,6 +499,11 @@ reproduced unless explicitly stated.
   floorcheck passed 131 tests. An earlier fpvec-lab run passed 21 core tests,
   with its renderer blocked by missing OpenCV. These checks do not reproduce
   paper metrics.
+- **Publication-status refresh (2026-12-05):** FML is now a CVPR 2026 paper;
+  the sketch-retrieval building paper is in CAADRIA 2026; BIMStruct3D is in the
+  EC3 2026 proceedings; SE-VGAE is in *Building and Environment* (2025); and
+  3D-GPT has a 3DV 2025 proceedings DOI. Their rows now use the primary publisher
+  links, with arXiv retained where applicable.
 
 - **House-GAN++:** the improved mask-conditioned generator exists, but the
   default train/test scripts import a different generator. Paper-faithful
@@ -657,11 +662,17 @@ reproduced unless explicitly stated.
 - **ChatAssistDesign (`2f0db9b6`):** official LLM designer/memory managers and
   ConDiffPlan training/editing source are present; non-commercial GPLv3,
   external data/weights, and stale README paths remain.
-- **HomeWorld (`f27ac177`):** the repository has drifted materially from the
-  README/assets-only `cdca1cae` pin. Floorplan, furniture, and object scripts are
-  now present, and the official README links public floorplan checkpoint/data;
-  no root license or root lockfile was found, and Blender, SAM 3D, Qwen-Image,
-  external assets, and provider APIs remain separate dependencies.
+- **HomeWorld (`45c73ef3`):** the December 2026 pin supersedes both the
+  README/assets-only `cdca1cae` state and the earlier `f27ac177` release. It adds
+  a production center-view `main.py`, an asset matcher, side-view scripts,
+  surface extraction/implemented `parse_desk.py`, and a documented `unittest`
+  suite (not run here). Named source was read at `main.py:130`,
+  `parse_desk.py:242`, `kdtree2topology.py:91`, and `asset_matcher.py:298`.
+  Furniture assets are linked as CC BY-NC-SA 4.0, but the
+  Hugging Face card points to a `HomeWorld-3D-Assets` repo that returned 401 and
+  the linked `HouseHold-Assets` repo exposed only a README at check time. No
+  root license or root lockfile was found; Blender, SAM 3D, Qwen-Image, and
+  provider APIs remain separate dependencies.
 - **Tell2Design (`938d9c02`):** T5 source and dataset tooling exist; no root
   license file was found, run/license paths are stale, `T5` scripts contain
   author-machine paths, and the dataset is CC BY-NC 4.0.
